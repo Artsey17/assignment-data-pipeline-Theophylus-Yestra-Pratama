@@ -4,7 +4,7 @@
 **Peserta:** Theophylus Yestra Pratama/AI-78       
 **Repository:** `assignment-data-pipeline-Theophylus-Yestra-Pratama`
 
-Project ini membangun pipeline **ETL (Extract, Transform, Load)** menggunakan Python, Pandas, dan NumPy untuk mengolah dataset otomotif mentah (`automobileEDA_dirty_training.csv`) menjadi processed dataset yang bersih, terstandarisasi, dan siap digunakan untuk tahap analisis maupun pemodelan Machine Learning dalam satu kali eksekusi.
+Project ini membangun pipeline **ETL (Extract, Transform, Load)** menggunakan Python, Pandas, dan NumPy untuk mengolah dataset otomotif mentah (`automobileEDA_dirty_training.csv`) menjadi dataset yang bersih dan siap digunakan untuk tahap analisis maupun pemodelan Machine Learning dalam satu kali eksekusi.
 
 ![Data Flow Diagram](documentation/data-flow-diagram.png)
 
@@ -14,9 +14,9 @@ Project ini membangun pipeline **ETL (Extract, Transform, Load)** menggunakan Py
 
 | Informasi | Detail |
 |---|---|
-| **Sumber Dataset** | `Dataset_Sesi_3.zip` — ReWork Academy AI Engineering Bootcamp (diadaptasi dari *UCI Automobile Dataset / 1985 Auto Imports Database*) |
+| **Dataset** | `Dataset_Sesi_3.zip` — ReWork Academy AI Engineering Bootcamp (diadaptasi dari *UCI Automobile Dataset / 1985 Auto Imports Database*) |
 | **Input Pipeline** | `data/raw/automobileEDA_dirty_training.csv` |
-| **Deskripsi** | Dataset tabular berisi spesifikasi teknis kendaraan (merek, tipe bodi, penggerak roda, dimensi, mesin, konsumsi bahan bakar), tingkat risiko asuransi (`symboling`), harga (`price`), dan tanggal transaksi (`transaction_date`). |
+| **Deskripsi Singkat** | Dataset tabular berisi spesifikasi teknis kendaraan (merek, tipe bodi, penggerak roda, dimensi, mesin, konsumsi bahan bakar), tingkat risiko asuransi (`symboling`), harga (`price`), dan tanggal transaksi (`transaction_date`). |
 | **Prinsip Data** | Dataset mentah di `data/raw/` tidak pernah ditimpa atau diubah; seluruh hasil pengolahan disimpan sebagai file baru di `data/processed/`. |
 
 ---

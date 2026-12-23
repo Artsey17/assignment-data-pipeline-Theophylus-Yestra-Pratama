@@ -2,7 +2,6 @@
 
 **Program:** ReWork Academy — AI Engineering Bootcamp  
 **Peserta:** Theophylus Yestra Pratama/AI-78
-
 **Repository:** `assignment-data-pipeline-Theophylus-Yestra-Pratama`
 
 Project ini membangun pipeline **ETL (Extract, Transform, Load)** menggunakan Python, Pandas, dan NumPy untuk mengolah dataset otomotif mentah (`automobileEDA_dirty_training.csv`) menjadi processed dataset yang bersih, terstandarisasi, dan siap digunakan untuk tahap analisis maupun pemodelan Machine Learning dalam satu kali eksekusi.
